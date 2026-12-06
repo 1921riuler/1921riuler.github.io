@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@1921riuler · Futebol em dados</title>
+<meta name="description" content="Projetos de futebol e dados de Riuler (@1921riuler): Monte seu time 2027, Guia Conmebol 2027 e Almanaque Celeste.">
+<meta property="og:title" content="@1921riuler · Futebol em dados">
+<meta property="og:description" content="Monte seu time 2027, Guia Conmebol 2027 e Almanaque Celeste.">
+<meta property="og:image" content="https://1921riuler.github.io/monte.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#0b1210;--surface:#141d1a;--line:#26332e;--fg:#eaf1ee;--muted:#9bada6;--accent:#43c493;
+--display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 var(--body)}
+.in{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 28px}
+.handle{font-family:var(--display);font-weight:700;letter-spacing:.06em;color:var(--accent);font-size:1.05rem}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,7vw,4.2rem);line-height:1;margin:8px 0 12px;text-wrap:balance}
+header p{color:var(--muted);max-width:56ch;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;padding:12px 0 48px}
+a.card{display:grid;grid-template-rows:auto 1fr;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+a.card:hover,a.card:focus-visible{transform:translateY(-3px);border-color:var(--c);outline:none}
+a.card:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+.cover{aspect-ratio:1200/630;background:#0d1a15 center/cover no-repeat;display:grid;place-items:center;border-bottom:3px solid var(--c)}
+.cover b{font-family:var(--display);font-weight:800;font-size:2.4rem;line-height:1;text-align:center;padding:0 16px;color:#fff;text-wrap:balance}
+.cover div{text-align:center;padding:0 12px}
+.cover small{display:block;font-family:var(--body);font-weight:500;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin-top:8px;color:var(--c)}
+.guia{background:linear-gradient(135deg,#0d0d0d,#2a2210)}
+.alm{background:linear-gradient(135deg,#071a47,#1d4fc4)}
+.body{padding:16px 18px 18px;display:grid;gap:6px;align-content:start}
+.body h2{font-family:var(--display);font-weight:700;font-size:1.5rem;margin:0}
+.body p{margin:0;color:var(--muted);font-size:.93rem}
+.go{margin-top:6px;font-weight:600;font-size:.88rem;color:var(--c)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:.82rem}
+footer p{margin:0 0 6px;max-width:80ch}
+@media (prefers-reduced-motion:reduce){a.card{transition:none}}
+</style></head><body>
+<header><div class="in">
+  <div class="handle">@1921riuler</div>
+  <h1>Futebol em dados</h1>
+  <p>Três projetos de Riuler: monte um time, acompanhe o caminho para a Libertadores e a Sul-Americana de 2027 e navegue pela história do Cruzeiro.</p>
+</div></header>
+<main class="in"><div class="grid">
+  <a class="card" style="--c:#43c493" href="monte-seu-time/">
+    <div class="cover" style="background-image:url(monte.png)" role="img" aria-label="Monte seu time 2027"></div>
+    <div class="body"><h2>Monte seu time 2027</h2><p>Escolha o clube, contrate e venda jogadores dentro do orçamento e veja a nota do elenco, com sugestões do Scout.</p><span class="go">Abrir →</span></div>
+  </a>
+  <a class="card" style="--c:#d4a62a" href="guia-conmebol/">
+    <div class="cover guia"><div><b>Guia Conmebol 2027</b><small>Libertadores · Sul-Americana · Ranking</small></div></div>
+    <div class="body"><h2>Guia Conmebol 2027</h2><p>Potes do sorteio, pré-Libertadores, Fase 1 da Sul-Americana e o ranking de clubes, com simuladores de placares.</p><span class="go">Abrir →</span></div>
+  </a>
+  <a class="card" style="--c:#7fa8ff" href="almanaque-celeste/">
+    <div class="cover alm"><div><b>Almanaque Celeste</b><small>Cruzeiro · 1921–2026</small></div></div>
+    <div class="body"><h2>Almanaque Celeste</h2><p>Estatísticas históricas do Cruzeiro: jogos, resultados, artilheiros, garçons e adversários por competição e temporada.</p><span class="go">Abrir →</span></div>
+  </a>
+</div></main>
+<footer><div class="in">
+  <p>Projetos independentes e não oficiais, feitos por Riuler (@1921riuler). Escudos, logotipos e nomes pertencem aos seus clubes e entidades.</p>
+  <p>Os dados vêm de fontes públicas e as projeções são estimativas, não previsões.</p>
+</div></footer>
+</body></html>
