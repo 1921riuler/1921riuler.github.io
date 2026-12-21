@@ -2,32 +2,73 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>@1921riuler · Futebol em dados</title>
-<meta name="description" content="Projetos de futebol e dados de Riuler (@1921riuler): Monte seu time 2027, Guia Conmebol 2027, Almanaque Celeste, Chances do Brasileirão, Quanto rende quem chega, Quanto custa um ponto, Pontos no fim do jogo, Trocar de técnico resolve?, Mando de campo, Radar de jovens promessas, Convocáveis 2030, Força de clubes e ligas, Retorno das contratações, Quem revela e quem vende, Calendário e desgaste, Previsão e acerto, Quem é insubstituível, Brasileirão Feminino, xG próprio, Bola parada, Ocupação de estádios e Goleiros.">
+<meta name="description" content="Projetos de futebol e dados de Riuler (@1921riuler): Guia do Brasileirão 2027, Guia Conmebol 2027, Monte seu time 2027, Almanaque Celeste, Chances do Brasileirão, Quanto rende quem chega, Quanto custa um ponto, Pontos no fim do jogo, Trocar de técnico resolve?, Mando de campo, Radar de jovens promessas, Convocáveis 2030, Força de clubes e ligas, Retorno das contratações, Quem revela e quem vende, Calendário e desgaste, Previsão e acerto, Quem é insubstituível, Brasileirão Feminino, xG próprio, Bola parada, Ocupação de estádios e Goleiros.">
 <meta property="og:title" content="@1921riuler · Futebol em dados">
-<meta property="og:description" content="Monte seu time 2027, Guia Conmebol 2027, Almanaque Celeste, Chances do Brasileirão, Quanto rende quem chega, Quanto custa um ponto, Pontos no fim do jogo, Trocar de técnico resolve?, Mando de campo, Radar de jovens promessas, Convocáveis 2030, Força de clubes e ligas, Retorno das contratações, Quem revela e quem vende, Calendário e desgaste, Previsão e acerto, Quem é insubstituível, Brasileirão Feminino, xG próprio, Bola parada, Ocupação de estádios e Goleiros.">
+<meta property="og:description" content="Guia do Brasileirão 2027, Guia Conmebol 2027, Monte seu time 2027, Almanaque Celeste, Chances do Brasileirão, Quanto rende quem chega, Quanto custa um ponto, Pontos no fim do jogo, Trocar de técnico resolve?, Mando de campo, Radar de jovens promessas, Convocáveis 2030, Força de clubes e ligas, Retorno das contratações, Quem revela e quem vende, Calendário e desgaste, Previsão e acerto, Quem é insubstituível, Brasileirão Feminino, xG próprio, Bola parada, Ocupação de estádios e Goleiros.">
 <meta property="og:image" content="https://1921riuler.github.io/monte.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{--bg:#0b1210;--surface:#141d1a;--line:#26332e;--fg:#eaf1ee;--muted:#9bada6;--accent:#43c493;
+:root{--bg:#0b1210;--surface:#141d1a;--surface2:#19251f;--line:#26332e;--fg:#eaf1ee;--muted:#9bada6;--accent:#43c493;
 --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 var(--body)}
-.in{max-width:1080px;margin:0 auto;padding:0 20px}
-header{padding:56px 0 28px}
-.handle{font-family:var(--display);font-weight:700;letter-spacing:.06em;color:var(--accent);font-size:1.05rem}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,7vw,4.2rem);line-height:1;margin:8px 0 12px;text-wrap:balance}
-header p{color:var(--muted);max-width:60ch;margin:0;font-size:1.05rem}
-h2.sec{font-family:var(--display);font-weight:700;font-size:1.6rem;margin:8px 0 14px;padding-top:14px;border-top:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;padding:12px 0 48px}
-a.card{display:grid;grid-template-rows:auto 1fr;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
-a.card:hover,a.card:focus-visible{transform:translateY(-3px);border-color:var(--c);outline:none}
+.in{max-width:1180px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+/* topo */
+header{position:relative;overflow:hidden;padding:60px 0 44px;background:radial-gradient(900px 380px at 85% -10%,rgba(67,196,147,.22),transparent 60%),radial-gradient(600px 300px at 0% 110%,rgba(212,166,42,.12),transparent 60%);border-bottom:1px solid var(--line)}
+header::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border:2px solid rgba(255,255,255,.05);border-radius:50%}
+header::after{content:"";position:absolute;right:-30px;top:-30px;width:240px;height:240px;border:2px solid rgba(255,255,255,.05);border-radius:50%}
+.handle{font-family:var(--display);font-weight:700;letter-spacing:.08em;color:var(--accent);font-size:1.1rem}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,7.5vw,4.8rem);line-height:.98;margin:8px 0 14px;text-wrap:balance}
+h1 em{font-style:normal;color:var(--accent)}
+header p{color:var(--muted);max-width:62ch;margin:0;font-size:1.08rem;position:relative}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;position:relative}
+.stats span{background:rgba(20,29,26,.8);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:.88rem;color:var(--muted)}
+.stats b{color:var(--fg);font-family:var(--display);font-size:1.2rem;margin-right:5px}
+/* títulos de seção */
+.sec{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:44px 0 18px}
+.sec h2{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.4rem);line-height:1;margin:0;padding-left:14px;border-left:5px solid var(--accent)}
+.sec p{margin:6px 0 0;color:var(--muted);font-size:.98rem;flex-basis:100%;padding-left:19px}
+/* destaques */
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+a.fcard{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line);border-top:4px solid var(--c);border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .2s,box-shadow .2s,border-color .2s}
+a.fcard:hover,a.fcard:focus-visible{transform:translateY(-6px);box-shadow:0 18px 44px rgba(0,0,0,.5),0 0 0 1px var(--c),0 0 36px -8px var(--c);outline:none}
+a.fcard:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+.fcover{position:relative;aspect-ratio:1200/630;background:#0d1a15 center/cover no-repeat}
+.fnum{flex:none;width:34px;height:34px;border-radius:50%;background:var(--c);color:#06130e;font:800 1.3rem var(--display);display:grid;place-items:center;}
+.ftop{display:flex;align-items:center;gap:10px}
+.fnew{position:absolute;right:12px;top:12px;background:#ff8f6b;color:#1a0a05;font:700 .74rem var(--body);letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:99px;box-shadow:0 4px 14px rgba(0,0,0,.5)}
+.fbody{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.fbody h3{font-family:var(--display);font-weight:800;font-size:1.9rem;line-height:1;margin:0}
+.fbody p{margin:0;color:var(--muted);font-size:.96rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:.76rem;padding:3px 10px;border-radius:99px;border:1px solid var(--line);color:var(--fg);background:rgba(255,255,255,.03)}
+.btn{margin-top:auto;display:inline-flex;align-self:flex-start;align-items:center;gap:8px;background:var(--c);color:#06130e;font-weight:700;font-size:.95rem;padding:10px 18px;border-radius:10px;transition:gap .15s}
+a.fcard:hover .btn{gap:14px}
+/* filtros */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.chips button{font:600 .88rem var(--body);background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer;transition:all .15s}
+.chips button:hover{color:var(--fg);border-color:var(--muted)}
+.chips button[aria-pressed=true]{background:var(--accent);color:#06130e;border-color:var(--accent)}
+.chips small{opacity:.7;margin-left:4px}
+/* demais cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;padding-bottom:56px}
+a.card{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .15s,border-color .15s,box-shadow .15s}
+a.card:hover,a.card:focus-visible{transform:translateY(-4px);border-color:var(--c);box-shadow:0 12px 28px rgba(0,0,0,.4),0 0 28px -10px var(--c);outline:none}
 a.card:focus-visible{outline:2px solid var(--c);outline-offset:3px}
-.cover{aspect-ratio:1200/630;background:#0d1a15 center/cover no-repeat;display:grid;place-items:center;border-bottom:3px solid var(--c)}
-.cover b{font-family:var(--display);font-weight:800;font-size:2.4rem;line-height:1;text-align:center;padding:0 16px;color:#fff;text-wrap:balance}
-.cover div{text-align:center;padding:0 12px}
-.cover small{display:block;font-family:var(--body);font-weight:500;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin-top:8px;color:var(--c)}
+a.card[hidden]{display:none}
+.cover{position:relative;overflow:hidden;min-height:140px;padding:42px 18px 16px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:3px solid var(--c);background:#0d1a15}
+.cover::after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;border:2px solid rgba(255,255,255,.12);box-shadow:inset 0 0 0 18px rgba(255,255,255,.03)}
+.pill{position:absolute;left:14px;top:12px;z-index:1;font:600 .68rem var(--body);letter-spacing:.1em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.18);padding:3px 9px;border-radius:99px}
+.cover b{position:relative;z-index:1;font-family:var(--display);font-weight:800;font-size:2.5rem;line-height:.95;color:#fff;text-wrap:balance}
+.cover small{position:relative;z-index:1;margin-top:5px;font-size:.82rem;color:var(--c);font-weight:600}
+.body{padding:14px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.body h3{font-family:var(--display);font-weight:700;font-size:1.45rem;line-height:1.05;margin:0}
+.body p{margin:0;color:var(--muted);font-size:.92rem}
+.go{margin-top:auto;padding-top:8px;font-weight:700;font-size:.88rem;color:var(--c)}
 .guia{background:linear-gradient(135deg,#0d0d0d,#2a2210)}
 .alm{background:linear-gradient(135deg,#071a47,#1d4fc4)}
 .chc{background:linear-gradient(135deg,#1f1804,#9a7414)}
@@ -50,118 +91,125 @@ a.card:focus-visible{outline:2px solid var(--c);outline-offset:3px}
 .oce{background:linear-gradient(135deg,#0b1a26,#3b8fc7)}
 .gol{background:linear-gradient(135deg,#1f0d0a,#e0603a)}
 .gbr{background:linear-gradient(135deg,#071a15,#2a9d78)}
-.body{padding:16px 18px 18px;display:grid;gap:6px;align-content:start}
-.body h2{font-family:var(--display);font-weight:700;font-size:1.5rem;margin:0}
-.body p{margin:0;color:var(--muted);font-size:.93rem}
-.go{margin-top:6px;font-weight:600;font-size:.88rem;color:var(--c)}
-footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:.82rem}
+footer{border-top:1px solid var(--line);padding:26px 0 44px;color:var(--muted);font-size:.84rem;background:rgba(0,0,0,.2)}
 footer p{margin:0 0 6px;max-width:80ch}
-@media (prefers-reduced-motion:reduce){a.card{transition:none}}
+@media (max-width:980px){.feat{grid-template-columns:1fr;max-width:620px}}
+@media (max-width:560px){header{padding:40px 0 32px}.grid{grid-template-columns:1fr}.cover b{font-size:2.2rem}}
+@media (prefers-reduced-motion:reduce){a.fcard,a.card,.btn{transition:none}html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="in">
   <div class="handle">@1921riuler</div>
-  <h1>Olá, eu sou o Riuler</h1>
+  <h1>Olá, eu sou o <em>Riuler</em></h1>
   <p>Trabalho com dados e uso o futebol como campo de prática. Gosto de transformar números em coisas que dá para usar, como simuladores, painéis e histórico de campeonatos, com Python, SQL e muita curiosidade.</p>
+  <div class="stats"><span><b>3</b>guias de 2027</span><span><b id="n-an">20</b>análises de dados</span><span>Python · SQL · aprendizado de máquina</span></div>
 </div></header>
 <main class="in">
-<h2 class="sec">Projetos</h2>
-<div class="grid">
-  <a class="card" style="--c:#43c493" href="monte-seu-time/">
-    <div class="cover" style="background-image:url(monte.png)" role="img" aria-label="Monte seu time 2027"></div>
-    <div class="body"><h2>Monte seu time 2027</h2><p>Escolha o clube, contrate e venda jogadores dentro do orçamento e veja a nota do elenco, com sugestões do Scout.</p><span class="go">Abrir →</span></div>
+<div class="sec" id="comece"><h2>Comece por aqui</h2><p>Os três guias de 2027: toque em um deles para abrir.</p></div>
+<div class="feat">
+  <a class="fcard" style="--c:#43c493" href="guia-brasileirao-2027/">
+    <div class="fcover" style="background-image:url(guia-brasileirao-2027/og.png)" role="img" aria-label="Guia do Brasileirão 2027"><span class="fnew">Novo</span></div>
+    <div class="fbody"><div class="ftop"><span class="fnum">1</span><h3>Guia do Brasileirão 2027</h3></div><p>A tabela completa da CBF, a projeção de cada clube com aprendizado de máquina, a agenda com as copas e um simulador de cenários.</p><div class="tags"><span>380 jogos</span><span>Projeção de título e rebaixamento</span><span>Comparador de clubes</span></div><span class="btn">Abrir o guia →</span></div>
   </a>
-  <a class="card" style="--c:#d4a62a" href="guia-conmebol/">
-    <div class="cover guia"><div><b>Guia Conmebol 2027</b><small>Libertadores · Sul-Americana · Ranking</small></div></div>
-    <div class="body"><h2>Guia Conmebol 2027</h2><p>Potes do sorteio, pré-Libertadores, Fase 1 da Sul-Americana e o ranking de clubes, com simuladores de placares.</p><span class="go">Abrir →</span></div>
+  <a class="fcard" style="--c:#d4a62a" href="guia-conmebol/">
+    <div class="fcover" style="background-image:url(guia-conmebol/capa.png)" role="img" aria-label="Guia Conmebol 2027"></div>
+    <div class="fbody"><div class="ftop"><span class="fnum">2</span><h3>Guia Conmebol 2027</h3></div><p>Potes do sorteio, pré-Libertadores, Fase 1 da Sul-Americana e o ranking de clubes, com simuladores de placares.</p><div class="tags"><span>Libertadores</span><span>Sul-Americana</span><span>Ranking de clubes</span></div><span class="btn">Abrir o guia →</span></div>
   </a>
-  <a class="card" style="--c:#7fa8ff" href="almanaque-celeste/">
-    <div class="cover alm"><div><b>Almanaque Celeste</b><small>Cruzeiro · 1921–2026</small></div></div>
-    <div class="body"><h2>Almanaque Celeste</h2><p>Estatísticas históricas do Cruzeiro: jogos, resultados, artilheiros, garçons e adversários por competição e temporada.</p><span class="go">Abrir →</span></div>
+  <a class="fcard" style="--c:#7fe3a6" href="monte-seu-time/">
+    <div class="fcover" style="background-image:url(monte.png)" role="img" aria-label="Monte seu time 2027"></div>
+    <div class="fbody"><div class="ftop"><span class="fnum">3</span><h3>Monte seu time 2027</h3></div><p>Escolha o clube, contrate e venda jogadores dentro do orçamento e veja a nota do elenco, com sugestões do Scout.</p><div class="tags"><span>16 clubes da Série A</span><span>6 formações</span><span>Sugestões do Scout</span></div><span class="btn">Montar meu time →</span></div>
   </a>
-  <a class="card" style="--c:#f2c14e" href="chances-brasileirao/">
-    <div class="cover chc"><div><b>Chances do Brasileirão</b><small>Título, Libertadores e Z4</small></div></div>
-    <div class="body"><h2>Chances do Brasileirão</h2><p>Probabilidade de título, Libertadores e rebaixamento semana a semana, de 2021 a 2026, com um modelo que mostra o quanto acerta.</p><span class="go">Abrir →</span></div>
+</div>
+<div class="sec" id="analises"><h2>Análises e estudos</h2><p>Perguntas sobre o futebol brasileiro respondidas com dados. Escolha um tema ou veja todas.</p></div>
+<div class="chips" role="group" aria-label="Filtrar por tema"><button type="button" aria-pressed="true" data-cat="">Todas<small>20</small></button><button type="button" aria-pressed="false" data-cat="Previsões">Previsões<small>3</small></button><button type="button" aria-pressed="false" data-cat="Dinheiro e mercado">Dinheiro e mercado<small>4</small></button><button type="button" aria-pressed="false" data-cat="Jogadores">Jogadores<small>4</small></button><button type="button" aria-pressed="false" data-cat="Em campo">Em campo<small>6</small></button><button type="button" aria-pressed="false" data-cat="Clubes e ligas">Clubes e ligas<small>3</small></button></div>
+<div class="grid" id="grid">
+  <a class="card" style="--c:#7fa8ff" href="almanaque-celeste/" data-cat="Clubes e ligas">
+    <div class="cover alm"><span class="pill">Clubes e ligas</span><b>Cruzeiro</b><small>todos os jogos, por competição</small></div>
+    <div class="body"><h3>Almanaque Celeste</h3><p>Estatísticas históricas do Cruzeiro: jogos, resultados, artilheiros, garçons e adversários por competição e temporada.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#ff8f6b" href="quanto-rende/">
-    <div class="cover qrd"><div><b>Quanto rende quem chega</b><small>23 ligas · Série A</small></div></div>
-    <div class="body"><h2>Quanto rende quem chega</h2><p>Quanto a nota de um jogador muda ao vir para a Série A, liga por liga, com simulador e os reforços de 2024 a 2026.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#f2c14e" href="chances-brasileirao/" data-cat="Previsões">
+    <div class="cover chc"><span class="pill">Previsões</span><b>2021–2026</b><small>semana a semana</small></div>
+    <div class="body"><h3>Chances do Brasileirão</h3><p>Probabilidade de título, Libertadores e rebaixamento semana a semana, de 2021 a 2026, com um modelo que mostra o quanto acerta.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#6ea8ff" href="custo-do-ponto/">
-    <div class="cover cdp"><div><b>Quanto custa um ponto</b><small>Finanças · SAFs · 2020-2026</small></div></div>
-    <div class="body"><h2>Quanto custa um ponto</h2><p>Gasto com futebol contra pontos na Série A: quem rende acima do que gasta, custo por ponto e se as SAFs são mais eficientes.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#ff8f6b" href="quanto-rende/" data-cat="Dinheiro e mercado">
+    <div class="cover qrd"><span class="pill">Dinheiro e mercado</span><b>Série A</b><small>nota ao chegar, liga por liga</small></div>
+    <div class="body"><h3>Quanto rende quem chega</h3><p>Quanto a nota de um jogador muda ao vir para a Série A, liga por liga, com simulador e os reforços de 2024 a 2026.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#b48cff" href="fim-de-jogo/">
-    <div class="cover fdj"><div><b>Pontos no fim do jogo</b><small>Depois dos 75' · 2020-2026</small></div></div>
-    <div class="body"><h2>Pontos no fim do jogo</h2><p>Quem ganha e quem perde pontos depois dos 75 minutos, vitórias que escaparam, viradas e se saber fechar jogo é habilidade ou sorte.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#6ea8ff" href="custo-do-ponto/" data-cat="Dinheiro e mercado">
+    <div class="cover cdp"><span class="pill">Dinheiro e mercado</span><b>R$ por ponto</b><small>gasto x desempenho</small></div>
+    <div class="body"><h3>Quanto custa um ponto</h3><p>Gasto com futebol contra pontos na Série A: quem rende acima do que gasta, custo por ponto e se as SAFs são mais eficientes.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#ff6b6b" href="troca-de-tecnico/">
-    <div class="cover tdt"><div><b>Trocar de técnico resolve?</b><small>142 trocas · 2020-2026</small></div></div>
-    <div class="body"><h2>Trocar de técnico resolve?</h2><p>Todas as trocas de técnico da Série A comparadas com times parecidos que mantiveram o técnico, a dança dos técnicos e a linha do tempo de cada clube.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#b48cff" href="fim-de-jogo/" data-cat="Em campo">
+    <div class="cover fdj"><span class="pill">Em campo</span><b>75 min</b><small>quem ganha e perde pontos no fim</small></div>
+    <div class="body"><h3>Pontos no fim do jogo</h3><p>Quem ganha e quem perde pontos depois dos 75 minutos, vitórias que escaparam, viradas e se saber fechar jogo é habilidade ou sorte.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#43c493" href="mando-de-campo/">
-    <div class="cover mdc"><div><b>Mando de campo</b><small>2020 sem público · 2020-2026</small></div></div>
-    <div class="body"><h2>Mando de campo</h2><p>Quanto o mandante ganha a mais e de onde vem: o ano sem público, a viagem, os clássicos da mesma cidade, a torcida e o mando de cada clube.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#ff6b6b" href="troca-de-tecnico/" data-cat="Em campo">
+    <div class="cover tdt"><span class="pill">Em campo</span><b>Resolve?</b><small>trocar de técnico: todas as trocas da Série A</small></div>
+    <div class="body"><h3>Trocar de técnico resolve?</h3><p>Todas as trocas de técnico da Série A comparadas com times parecidos que mantiveram o técnico, a dança dos técnicos e a linha do tempo de cada clube.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#f2c14e" href="jovens-promessas/">
-    <div class="cover jvp"><div><b>Radar de jovens promessas</b><small>Até 21 anos · Séries A e B</small></div></div>
-    <div class="body"><h2>Radar de jovens promessas</h2><p>Os jovens de até 21 anos com mais chance de virar titular da Série A, com um modelo testado em dez temporadas e o radar do ano passado conferido.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#43c493" href="mando-de-campo/" data-cat="Em campo">
+    <div class="cover mdc"><span class="pill">Em campo</span><b>≈ 15%</b><small>do mando vem da torcida</small></div>
+    <div class="body"><h3>Mando de campo</h3><p>Quanto o mandante ganha a mais e de onde vem: o ano sem público, a viagem, os clássicos da mesma cidade, a torcida e o mando de cada clube.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#6ea8ff" href="convocaveis-2030/">
-    <div class="cover cv30"><div><b>Convocáveis 2030</b><small>Brasileiros em 29 ligas</small></div></div>
-    <div class="body"><h2>Convocáveis 2030</h2><p>Os jogadores brasileiros do Brasil, das cinco grandes da Europa e de outras ligas numa escala comum, por posição e idade em 2030.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#f2c14e" href="jovens-promessas/" data-cat="Jogadores">
+    <div class="cover jvp"><span class="pill">Jogadores</span><b>até 21 anos</b><small>radar de futuros titulares</small></div>
+    <div class="body"><h3>Radar de jovens promessas</h3><p>Os jovens de até 21 anos com mais chance de virar titular da Série A, com um modelo testado em dez temporadas e o radar do ano passado conferido.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#e0a83a" href="forca-de-clubes/">
-    <div class="cover fdc"><div><b>Força de clubes</b><small>27 ligas numa régua só</small></div></div>
-    <div class="body"><h2>Força de clubes e ligas</h2><p>As copas internacionais ligam as ligas: quanto a Série A fica atrás da Premier League e onde ficam Flamengo, Palmeiras e Cruzeiro entre os clubes do mundo.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#6ea8ff" href="convocaveis-2030/" data-cat="Jogadores">
+    <div class="cover cv30"><span class="pill">Jogadores</span><b>2030</b><small>brasileiros em todas as ligas</small></div>
+    <div class="body"><h3>Convocáveis 2030</h3><p>Os jogadores brasileiros do Brasil, das cinco grandes da Europa e de outras ligas numa escala comum, por posição e idade em 2030.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#ff7a90" href="retorno-contratacoes/">
-    <div class="cover rdc"><div><b>Retorno das contratações</b><small>Série A 2022-2026</small></div></div>
-    <div class="body"><h2>Retorno das contratações</h2><p>Quanto cada reforço custou e quanto jogou e rendeu: preço, idade e origem preveem o acerto? Melhores compras, caras que não jogaram e o gasto de cada clube.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#e0a83a" href="forca-de-clubes/" data-cat="Clubes e ligas">
+    <div class="cover fdc"><span class="pill">Clubes e ligas</span><b>Ranking</b><small>clubes e ligas ligados pelas copas</small></div>
+    <div class="body"><h3>Força de clubes e ligas</h3><p>As copas internacionais ligam as ligas: quanto a Série A fica atrás da Premier League e onde ficam Flamengo, Palmeiras e Cruzeiro entre os clubes do mundo.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#5fd0d6" href="quem-revela-quem-vende/">
-    <div class="cover qrv"><div><b>Quem revela e quem vende</b><small>€ 3,2 bi em vendas desde 2015</small></div></div>
-    <div class="body"><h2>Quem revela e quem vende</h2><p>As vendas dos clubes brasileiros: quem mais vende, para onde, com que idade, quanto vem da base e se os jogadores passaram a valer mais depois.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#ff7a90" href="retorno-contratacoes/" data-cat="Dinheiro e mercado">
+    <div class="cover rdc"><span class="pill">Dinheiro e mercado</span><b>1 em 7</b><small>reforços acerta</small></div>
+    <div class="body"><h3>Retorno das contratações</h3><p>Quanto cada reforço custou e quanto jogou e rendeu: preço, idade e origem preveem o acerto? Melhores compras, caras que não jogaram e o gasto de cada clube.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#f2c14e" href="calendario-e-desgaste/">
-    <div class="cover cde"><div><b>Calendário e desgaste</b><small>Série A 2019-2026</small></div></div>
-    <div class="body"><h2>Calendário e desgaste</h2><p>Quantos jogos cada clube fez, com quanto descanso e quanta viagem. O cansaço aparece no placar? E a altitude?</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#5fd0d6" href="quem-revela-quem-vende/" data-cat="Dinheiro e mercado">
+    <div class="cover qrv"><span class="pill">Dinheiro e mercado</span><b>€ 3,2 bi</b><small>em vendas, 2015–2026</small></div>
+    <div class="body"><h3>Quem revela e quem vende</h3><p>As vendas dos clubes brasileiros: quem mais vende, para onde, com que idade, quanto vem da base e se os jogadores passaram a valer mais depois.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#9b8cff" href="previsao-e-acerto/">
-    <div class="cover pea"><div><b>Previsão e acerto</b><small>Modelo × mercado</small></div></div>
-    <div class="body"><h2>Previsão e acerto</h2><p>Um modelo estatístico contra as casas de aposta em 2.279 jogos da Série A. Quem previu melhor, e dava para ganhar dinheiro?</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#f2c14e" href="calendario-e-desgaste/" data-cat="Em campo">
+    <div class="cover cde"><span class="pill">Em campo</span><b>Descanso</b><small>viagem e altitude no placar</small></div>
+    <div class="body"><h3>Calendário e desgaste</h3><p>Quantos jogos cada clube fez, com quanto descanso e quanta viagem. O cansaço aparece no placar? E a altitude?</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#ff8f6b" href="quem-e-insubstituivel/">
-    <div class="cover qei"><div><b>Quem é insubstituível</b><small>Série A 2022-2026</small></div></div>
-    <div class="body"><h2>Quem é insubstituível</h2><p>O saldo de gols com e sem cada titular habitual. Quanto custa um desfalque, e algum jogador faz mais falta que os outros da posição?</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#9b8cff" href="previsao-e-acerto/" data-cat="Previsões">
+    <div class="cover pea"><span class="pill">Previsões</span><b>2.279 jogos</b><small>modelo contra as casas de aposta</small></div>
+    <div class="body"><h3>Previsão e acerto</h3><p>Um modelo estatístico contra as casas de aposta em 2.279 jogos da Série A. Quem previu melhor, e dava para ganhar dinheiro?</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#e36fb4" href="brasileirao-feminino/">
-    <div class="cover bfe"><div><b>Brasileirão Feminino</b><small>A1 2016-2026</small></div></div>
-    <div class="body"><h2>Brasileirão Feminino</h2><p>Campeões, classificação, tabela geral e artilheiras da Série A1 feminina, e o quanto a liga é mais desigual que a masculina.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#ff8f6b" href="quem-e-insubstituivel/" data-cat="Jogadores">
+    <div class="cover qei"><span class="pill">Jogadores</span><b>≈ 0,1 gol</b><small>custo médio de um desfalque</small></div>
+    <div class="body"><h3>Quem é insubstituível</h3><p>O saldo de gols com e sem cada titular habitual. Quanto custa um desfalque, e algum jogador faz mais falta que os outros da posição?</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#43c493" href="xg-proprio/">
-    <div class="cover xgp"><div><b>xG próprio</b><small>70 mil chutes</small></div></div>
-    <div class="body"><h2>xG próprio</h2><p>Um modelo de gols esperados feito em casa, comparado ao do Sofascore, e quem finaliza bem de verdade ou só teve sorte.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#e36fb4" href="brasileirao-feminino/" data-cat="Clubes e ligas">
+    <div class="cover bfe"><span class="pill">Clubes e ligas</span><b>A1</b><small>campeãs, tabela e artilheiras</small></div>
+    <div class="body"><h3>Brasileirão Feminino</h3><p>Campeões, classificação, tabela geral e artilheiras da Série A1 feminina, e o quanto a liga é mais desigual que a masculina.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#f2c14e" href="bola-parada/">
-    <div class="cover bpa"><div><b>Bola parada</b><small>escanteio e falta</small></div></div>
-    <div class="body"><h2>Bola parada</h2><p>Quanto dos gols vem de escanteio, falta e segunda bola, que times criam e sofrem mais e se isso se repete no ano seguinte.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#43c493" href="xg-proprio/" data-cat="Previsões">
+    <div class="cover xgp"><span class="pill">Previsões</span><b>xG</b><small>feito em casa x Sofascore</small></div>
+    <div class="body"><h3>xG próprio</h3><p>Um modelo de gols esperados feito em casa, comparado ao do Sofascore, e quem finaliza bem de verdade ou só teve sorte.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#5aa9e6" href="ocupacao-de-estadios/">
-    <div class="cover oce"><div><b>Ocupação de estádios</b><small>2025-2026</small></div></div>
-    <div class="body"><h2>Ocupação de estádios</h2><p>Quanto dos lugares fica vazio na Série A: quais clubes enchem o estádio, quantos jogos lotam e o que muda com o horário.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#f2c14e" href="bola-parada/" data-cat="Em campo">
+    <div class="cover bpa"><span class="pill">Em campo</span><b>24%</b><small>dos gols vêm de bola parada</small></div>
+    <div class="body"><h3>Bola parada</h3><p>Quanto dos gols vem de escanteio, falta e segunda bola, que times criam e sofrem mais e se isso se repete no ano seguinte.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#ff8f6b" href="goleiros/">
-    <div class="cover gol"><div><b>Goleiros</b><small>gols evitados</small></div></div>
-    <div class="body"><h2>Goleiros</h2><p>Quantos gols cada goleiro da Série A evitou além do esperado pelos chutes, e por que isso quase nunca se repete no ano seguinte.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#5aa9e6" href="ocupacao-de-estadios/" data-cat="Em campo">
+    <div class="cover oce"><span class="pill">Em campo</span><b>55%</b><small>de ocupação; só 5% dos jogos lotam</small></div>
+    <div class="body"><h3>Ocupação de estádios</h3><p>Quanto dos lugares fica vazio na Série A: quais clubes enchem o estádio, quantos jogos lotam e o que muda com o horário.</p><span class="go">Abrir →</span></div>
   </a>
-  <a class="card" style="--c:#43c493" href="guia-brasileirao-2027/">
-    <div class="cover gbr"><div><b>Guia do Brasileirão 2027</b><small>380 jogos · projeção e simulador</small></div></div>
-    <div class="body"><h2>Guia do Brasileirão 2027</h2><p>A tabela completa da CBF, os 20 clubes, a pausa da Copa Feminina, os clássicos, a agenda de cada clube e o que a nossa base já mostra sobre o campeonato.</p><span class="go">Abrir →</span></div>
+  <a class="card" style="--c:#ff8f6b" href="goleiros/" data-cat="Jogadores">
+    <div class="cover gol"><span class="pill">Jogadores</span><b>xGOT</b><small>gols evitados, 2022–2026</small></div>
+    <div class="body"><h3>Goleiros</h3><p>Quantos gols cada goleiro da Série A evitou além do esperado pelos chutes, e por que isso quase nunca se repete no ano seguinte.</p><span class="go">Abrir →</span></div>
   </a>
 </div></main>
 <footer><div class="in">
   <p>Projetos independentes e não oficiais, feitos por Riuler (@1921riuler). Escudos, logotipos e nomes pertencem aos seus clubes e entidades.</p>
   <p>Os dados vêm de fontes públicas e as projeções são estimativas, não previsões.</p>
 </div></footer>
+<script>
+(function(){var b=document.querySelectorAll('.chips button'),c=document.querySelectorAll('#grid .card');
+b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.setAttribute('aria-pressed',y===x)});var k=x.dataset.cat;c.forEach(function(a){a.hidden=!!k&&a.dataset.cat!==k})})})})();
+</script>
 <script data-goatcounter="https://1921riuler.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
