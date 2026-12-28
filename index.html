@@ -2,9 +2,9 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>@1921riuler · Futebol em dados</title>
-<meta name="description" content="Projetos de futebol e dados de Riuler (@1921riuler): Guia do Brasileirão 2027, Guia Conmebol 2027, Monte seu time 2027, Almanaque Celeste, Chances do Brasileirão, Quanto rende quem chega, Quanto custa um ponto, Pontos no fim do jogo, Trocar de técnico resolve?, Mando de campo, Radar de jovens promessas, Convocáveis 2030, Força de clubes e ligas, Retorno das contratações, Quem revela e quem vende, Calendário e desgaste, Previsão e acerto, Quem é insubstituível, Brasileirão Feminino, xG próprio, Bola parada, Ocupação de estádios e Goleiros.">
+<meta name="description" content="Projetos de futebol e dados de Riuler (@1921riuler): Guia do Brasileirão 2027, Guia Conmebol 2027, Monte seu time 2027, Almanaque Celeste, Chances do Brasileirão, Quanto rende quem chega, Quanto custa um ponto, DREs dos clubes, Pontos no fim do jogo, Trocar de técnico resolve?, Mando de campo, Radar de jovens promessas, Convocáveis 2030, Força de clubes e ligas, Retorno das contratações, Quem revela e quem vende, Calendário e desgaste, Previsão e acerto, Quem é insubstituível, Brasileirão Feminino, xG próprio, Bola parada, Ocupação de estádios e Goleiros.">
 <meta property="og:title" content="@1921riuler · Futebol em dados">
-<meta property="og:description" content="Guia do Brasileirão 2027, Guia Conmebol 2027, Monte seu time 2027, Almanaque Celeste, Chances do Brasileirão, Quanto rende quem chega, Quanto custa um ponto, Pontos no fim do jogo, Trocar de técnico resolve?, Mando de campo, Radar de jovens promessas, Convocáveis 2030, Força de clubes e ligas, Retorno das contratações, Quem revela e quem vende, Calendário e desgaste, Previsão e acerto, Quem é insubstituível, Brasileirão Feminino, xG próprio, Bola parada, Ocupação de estádios e Goleiros.">
+<meta property="og:description" content="Guia do Brasileirão 2027, Guia Conmebol 2027, Monte seu time 2027, Almanaque Celeste, Chances do Brasileirão, Quanto rende quem chega, Quanto custa um ponto, DREs dos clubes, Pontos no fim do jogo, Trocar de técnico resolve?, Mando de campo, Radar de jovens promessas, Convocáveis 2030, Força de clubes e ligas, Retorno das contratações, Quem revela e quem vende, Calendário e desgaste, Previsão e acerto, Quem é insubstituível, Brasileirão Feminino, xG próprio, Bola parada, Ocupação de estádios e Goleiros.">
 <meta property="og:image" content="https://1921riuler.github.io/monte.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,6 +90,7 @@ a.card[hidden]{display:none}
 .bpa{background:linear-gradient(135deg,#1c1606,#d8a21f)}
 .oce{background:linear-gradient(135deg,#0b1a26,#3b8fc7)}
 .gol{background:linear-gradient(135deg,#1f0d0a,#e0603a)}
+.dre{background:linear-gradient(135deg,#0c1f14,#3d8f5f)}
 .gbr{background:linear-gradient(135deg,#071a15,#2a9d78)}
 footer{border-top:1px solid var(--line);padding:26px 0 44px;color:var(--muted);font-size:.84rem;background:rgba(0,0,0,.2)}
 footer p{margin:0 0 6px;max-width:80ch}
@@ -101,7 +102,7 @@ footer p{margin:0 0 6px;max-width:80ch}
   <div class="handle">@1921riuler</div>
   <h1>Olá, eu sou o <em>Riuler</em></h1>
   <p>Trabalho com dados e uso o futebol como campo de prática. Gosto de transformar números em coisas que dá para usar, como simuladores, painéis e histórico de campeonatos, com Python, SQL e muita curiosidade.</p>
-  <div class="stats"><span><b>3</b>guias de 2027</span><span><b id="n-an">20</b>análises de dados</span><span>Python · SQL · aprendizado de máquina</span></div>
+  <div class="stats"><span><b>3</b>guias de 2027</span><span><b id="n-an">21</b>análises de dados</span><span>Python · SQL · aprendizado de máquina</span></div>
 </div></header>
 <main class="in">
 <div class="sec" id="comece"><h2>Comece por aqui</h2><p>Os três guias de 2027: toque em um deles para abrir.</p></div>
@@ -120,7 +121,7 @@ footer p{margin:0 0 6px;max-width:80ch}
   </a>
 </div>
 <div class="sec" id="analises"><h2>Análises e estudos</h2><p>Perguntas sobre o futebol brasileiro respondidas com dados. Escolha um tema ou veja todas.</p></div>
-<div class="chips" role="group" aria-label="Filtrar por tema"><button type="button" aria-pressed="true" data-cat="">Todas<small>20</small></button><button type="button" aria-pressed="false" data-cat="Previsões">Previsões<small>3</small></button><button type="button" aria-pressed="false" data-cat="Dinheiro e mercado">Dinheiro e mercado<small>4</small></button><button type="button" aria-pressed="false" data-cat="Jogadores">Jogadores<small>4</small></button><button type="button" aria-pressed="false" data-cat="Em campo">Em campo<small>6</small></button><button type="button" aria-pressed="false" data-cat="Clubes e ligas">Clubes e ligas<small>3</small></button></div>
+<div class="chips" role="group" aria-label="Filtrar por tema"><button type="button" aria-pressed="true" data-cat="">Todas<small>21</small></button><button type="button" aria-pressed="false" data-cat="Previsões">Previsões<small>3</small></button><button type="button" aria-pressed="false" data-cat="Dinheiro e mercado">Dinheiro e mercado<small>5</small></button><button type="button" aria-pressed="false" data-cat="Jogadores">Jogadores<small>4</small></button><button type="button" aria-pressed="false" data-cat="Em campo">Em campo<small>6</small></button><button type="button" aria-pressed="false" data-cat="Clubes e ligas">Clubes e ligas<small>3</small></button></div>
 <div class="grid" id="grid">
   <a class="card" style="--c:#7fa8ff" href="almanaque-celeste/" data-cat="Clubes e ligas">
     <div class="cover alm"><span class="pill">Clubes e ligas</span><b>Cruzeiro</b><small>todos os jogos, por competição</small></div>
@@ -137,6 +138,10 @@ footer p{margin:0 0 6px;max-width:80ch}
   <a class="card" style="--c:#6ea8ff" href="custo-do-ponto/" data-cat="Dinheiro e mercado">
     <div class="cover cdp"><span class="pill">Dinheiro e mercado</span><b>R$ por ponto</b><small>gasto x desempenho</small></div>
     <div class="body"><h3>Quanto custa um ponto</h3><p>Gasto com futebol contra pontos na Série A: quem rende acima do que gasta, custo por ponto e se as SAFs são mais eficientes.</p><span class="go">Abrir →</span></div>
+  </a>
+  <a class="card" style="--c:#7fe3a6" href="dre-clubes-br/" data-cat="Dinheiro e mercado">
+    <div class="cover dre"><span class="pill">Dinheiro e mercado</span><b>DRE</b><small>cinco clubes, conta a conta</small></div>
+    <div class="body"><h3>DREs dos clubes</h3><p>Flamengo, Palmeiras, Cruzeiro, Athletico e Atlético-MG em 2024 e 2025: quem se paga sem vender jogador e a demonstração de resultado linha a linha.</p><span class="go">Abrir →</span></div>
   </a>
   <a class="card" style="--c:#b48cff" href="fim-de-jogo/" data-cat="Em campo">
     <div class="cover fdj"><span class="pill">Em campo</span><b>75 min</b><small>quem ganha e perde pontos no fim</small></div>
